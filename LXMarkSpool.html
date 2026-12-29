@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- LXMarkSpool 0.1.0
+<!-- LXMarkSpool 0.1.1
 MIT License
 
 Copyright (c) 2026 xytlx
@@ -30,11 +30,11 @@ SOFTWARE.
 <title>LXMarkSpool</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%0A%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23ff853d%22%2F%3E%0A%3Cpath%20fill%3D%22%23181919%22%20d%3D%22M10%2016h26v8H18v22h12v8H10zM40%2010h14v14h-7v-3L31%2037l-5-5%2015-15h-1z%22%2F%3E%0A%3Ccircle%20cx%3D%2244%22%20cy%3D%2242%22%20r%3D%2212%22%20fill%3D%22%23181919%22%2F%3E%0A%3Ccircle%20cx%3D%2244%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23ff853d%22%2F%3E%0A%3C%2Fsvg%3E">
 <style>
-:root{color-scheme:dark;--ink:#121314;--panel:#1e1f21;--line:#36373a;--edge:#4a4b4f;--sub:#afb0b6;--paper:#f8f7f4;--hot:#ff893f;--tint:#442e21;--tool:84px;--side:clamp(290px,22vw,356px);--film:188px}
+:root{color-scheme:dark;--ink:#121314;--panel:#1e1f21;--line:#36373a;--edge:#4a4b4f;--sub:#afb0b6;--paper:#f6f7f9;--hot:#83a8f3;--tint:#25334d;--tool:84px;--side:clamp(290px,22vw,356px);--film:188px}
 *{box-sizing:border-box;scrollbar-color:#54565b transparent;scrollbar-width:thin}
 body{margin:0;background:var(--ink);color:var(--paper);font:14px/1.45 "Segoe UI",system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
 #app{height:100dvh;min-height:570px;display:grid;grid-template-rows:72px minmax(0,1fr) var(--film);grid-template-columns:var(--tool) minmax(0,1fr) var(--side)}
-::selection{background:#ffc197;color:#111}
+::selection{background:#b9cff9;color:#111}
 [hidden]{display:none!important}
 h1,h2,h3,p{margin:0}
 h1{font-size:21px;letter-spacing:-.7px;white-space:nowrap}
@@ -47,7 +47,7 @@ button{background:transparent;justify-content:center;border:1px solid transparen
 button:disabled{opacity:.36;cursor:default}
 button:hover:enabled{background-color:#36373a;color:white}
 button:active:enabled{transform:scale(.975)}
-:focus-visible{outline:3px solid #ffb77c;outline-offset:2px}
+:focus-visible{outline:3px solid #aec7f8;outline-offset:2px}
 svg{display:block;flex:none}
 button svg,.glyph{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
 header{grid-column:1/-1;background:#1b1c1e;border-bottom:1px solid var(--line);padding:0 26px;gap:16px!important}
@@ -56,8 +56,8 @@ header{grid-column:1/-1;background:#1b1c1e;border-bottom:1px solid var(--line);p
 .spacer{flex:1}
 .split{width:1px;background:var(--line);height:24px;flex:none;margin:0 6px}
 .btn{height:40px;padding:0 16px;background:#292a2e;border-color:#46474a;box-shadow:inset 0 1px #ffffff08}
-.primary{background:var(--hot);color:#20160e;font-weight:700;border-color:transparent;min-width:115px}
-.primary:hover:enabled{background:#ffa466;color:#21150b}
+.primary{background:var(--hot);color:#111826;font-weight:700;border-color:transparent;min-width:115px}
+.primary:hover:enabled{background:#9bbaf6;color:#0e172a}
 #offline{font-size:13px;gap:6px;color:#b9bfbd;white-space:nowrap}
 #offline svg{width:16px;height:16px;color:#a3d6c2}
 .lang{background:#101113;border:1px solid var(--line);border-radius:9px;gap:2px;padding:3px}
@@ -66,14 +66,14 @@ header{grid-column:1/-1;background:#1b1c1e;border-bottom:1px solid var(--line);p
 #tools{background:var(--panel);border-right:1px solid var(--line);padding:20px 9px;display:flex;flex-direction:column;gap:10px;overflow:auto}
 #tools button{width:100%;flex-direction:column;gap:6px;min-height:62px;color:#c8c9ce;font-size:12px;padding:6px 0}
 #tools button svg{width:23px;height:23px}
-#tools button[aria-pressed=true]{color:#ff9c5e;background:#463125;border-color:#86502f}
+#tools button[aria-pressed=true]{color:#94b4f5;background:#29364e;border-color:#395ba1}
 #tools .split{width:auto;height:1px;margin:4px 10px}
 main{min-width:0;display:grid;grid-template-rows:54px minmax(0,1fr) 40px;background:#111214}
 #bar{gap:3px;padding:0 17px;background:#191a1c;border-bottom:1px solid #2e3033}
 #bar button,.square{padding:0;color:#d5d6da}
 #bar #fit{min-width:63px;font-size:13px;gap:4px}
 #fit svg{width:15px}
-#demo{font-size:12px;font-weight:600;color:#ffab73;background:var(--tint);padding:3px 8px;border-radius:5px;margin-right:7px}
+#demo{font-size:12px;font-weight:600;color:#a3bef6;background:var(--tint);padding:3px 8px;border-radius:5px;margin-right:7px}
 .clip{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
 #fileName{font-weight:600;flex:0 1 auto}
 #dims{white-space:nowrap;font-size:12px;margin-left:9px}
@@ -93,11 +93,11 @@ aside>section{padding:20px}
 #list{padding:0 12px 6px;overflow:auto;flex:1;min-height:120px}
 .mark{width:100%;justify-content:flex-start;min-height:39px;font-size:14px;font-weight:500;text-align:left;gap:11px;margin:3px 0;padding:5px 12px;color:#dfdfe3}
 .mark .clip{flex:1}
-.mark[aria-pressed=true]{background:#392c24;border-color:#94522c;color:#ffd6bc}
+.mark[aria-pressed=true]{background:#272e3e;border-color:#3660b6;color:#d0dffb}
 .mark .num,.symbol{display:grid;place-items:center;flex:none;width:26px;height:26px}
-.num{color:#1a1511;font-size:14px;font-weight:750;border-radius:50%}
+.num{color:#12171c;font-size:14px;font-weight:750;border-radius:50%}
 .symbol{color:#c7c9cf}
-.mark[aria-pressed=true] .symbol{color:#ffab73}
+.mark[aria-pressed=true] .symbol{color:#a3bef6}
 .mark .grip{width:14px;color:#909297;cursor:grab}
 #list p,#none{font-size:14px;line-height:1.6;color:var(--sub);padding:10px}
 #edit{border-top:1px solid var(--line);background:#212225}
@@ -114,11 +114,11 @@ textarea::placeholder{color:#a0a1a7}
 #size button{flex:1;background:#191a1c;border:1px solid var(--line);border-radius:0;font-size:13px}
 #size button:first-child{border-radius:7px 0 0 7px}
 #size button:last-child{border-radius:0 7px 7px 0}
-#size button[aria-pressed=true]{color:#ffad78;background:var(--tint);border-color:#86502f}
-#size button:hover{border-color:#cc916d}
+#size button[aria-pressed=true]{color:#a5c0f7;background:var(--tint);border-color:#395ba1}
+#size button:hover{border-color:#849fd4}
 #ops{margin-top:18px;gap:6px}
 #ops button{border:1px solid #414246}
-#remove{color:#ffc1b8;font-size:13px}
+#remove{color:#dec7fa;font-size:13px}
 #maskNote{margin-top:14px}
 footer{grid-column:1/-1;border-top:1px solid #3b3c3f;background:#1b1c1f;display:flex;flex-direction:column;padding:12px 24px 14px;gap:10px;min-width:0}
 #filmbar{gap:10px}
@@ -130,11 +130,11 @@ footer{grid-column:1/-1;border-top:1px solid #3b3c3f;background:#1b1c1f;display:
 .frame[aria-pressed=true]{border:2px solid var(--hot);box-shadow:0 0 0 2px #161618}
 .frame canvas{object-fit:contain;width:100%;height:100%}
 .frame .tag{position:absolute;top:6px;left:6px;color:#fff;background:#1a1a1ee8;border-radius:4px;font-size:12px;font-weight:700;padding:3px 7px}
-.frame[aria-pressed=true] .tag{background:var(--hot);color:#21160f}
+.frame[aria-pressed=true] .tag{background:var(--hot);color:#121927}
 #append{border:1px dashed #65666b;background:#222326;color:#d5d6dc;flex-direction:column;gap:6px;font-size:13px}
 #append svg{width:24px;height:24px}
 .over{outline:2px dashed var(--hot);outline-offset:-4px}
-#notice{position:fixed;bottom:calc(var(--film) + 48px);left:50%;transform:translateX(-50%);padding:13px 18px;max-width:min(95vw,580px);border-radius:10px;background:#f6eadc;color:#29211c;box-shadow:0 6px 30px #0006;z-index:4;font-weight:600;pointer-events:none}
+#notice{position:fixed;bottom:calc(var(--film) + 48px);left:50%;transform:translateX(-50%);padding:13px 18px;max-width:min(95vw,580px);border-radius:10px;background:#e6ecf9;color:#1e232b;box-shadow:0 6px 30px #0006;z-index:4;font-weight:600;pointer-events:none}
 dialog{background:#232426;border:1px solid var(--edge);border-radius:16px;max-width:min(92vw,490px);width:100%;padding:24px;box-shadow:0 24px 60px #0007;color:var(--paper)}
 dialog::backdrop{background:#070809ac}
 dialog h2{font-size:21px}
@@ -203,10 +203,10 @@ aside{grid-column:1/-1;grid-row:4;overflow:visible}
 <div id="app">
 <header class="row">
   <div id="brand" class="row"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="16" fill="#ff853d"/>
+<rect width="64" height="64" rx="16" fill="#80a7f3"/>
 <path fill="#181919" d="M10 16h26v8H18v22h12v8H10zM40 10h14v14h-7v-3L31 37l-5-5 15-15h-1z"/>
 <circle cx="44" cy="42" r="12" fill="#181919"/>
-<circle cx="44" cy="42" r="4.6" fill="#ff853d"/>
+<circle cx="44" cy="42" r="4.6" fill="#80a7f3"/>
 </svg><h1>LXMarkSpool</h1></div>
   <span class="split"></span>
   <button id="import" class="btn" data-icon="import" data-i="import"></button>
@@ -289,7 +289,7 @@ aside{grid-column:1/-1;grid-row:4;overflow:visible}
   <h3 data-i="markTitle"></h3><p data-i="markBody"></p>
   <h3 data-i="keysTitle"></h3><p data-i="keysBody"></p>
   <h3 data-i="privacyTitle"></h3><p data-i="privacyBody"></p>
-  <p class="sub">LXMarkSpool · 0.1.0</p>
+  <p class="sub">LXMarkSpool · 0.1.1</p>
 </dialog>
 <script>
 'use strict';
@@ -994,7 +994,7 @@ const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll(
 async function guide(images){
   const parts=['<!doctype html><html lang="'+lang+'"><meta charset="utf-8">',
     '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data:; style-src \'unsafe-inline\'; base-uri \'none\'">',
-    '<title>'+t('guide')+'</title><style>body{max-width:1080px;margin:40px auto;padding:0 4%;font:17px/1.55 system-ui,sans-serif;color:#212126}section{border-top:2px solid #222;margin-top:30px}img{max-width:100%;height:auto}li{margin:12px 0;overflow-wrap:anywhere;white-space:pre-wrap}li::marker{font-weight:700;color:#9b3b04}@media print{section+section{break-before:page}img{max-height:65vh}}</style><body><h1>'+t('guide')+'</h1>'];
+    '<title>'+t('guide')+'</title><style>body{max-width:1080px;margin:40px auto;padding:0 4%;font:17px/1.55 system-ui,sans-serif;color:#212126}section{border-top:2px solid #222;margin-top:30px}img{max-width:100%;height:auto}li{margin:12px 0;overflow-wrap:anywhere;white-space:pre-wrap}li::marker{font-weight:700;color:#1350c9}@media print{section+section{break-before:page}img{max-height:65vh}}</style><body><h1>'+t('guide')+'</h1>'];
   for(const [i,png] of images.entries()){
     const p=state.pages[i],name=t('page',{n:i+1});
     parts.push('<section><h2>'+name+'</h2><img alt="'+name+'" src="'+await dataURL(png)+'">');
@@ -1058,5 +1058,109 @@ for(const [k,delta] of [['up',-1],['down',1],['earlier',-1],['later',1]]){
 }
 state=samples();translate();render();
 </script>
+<style>
+:where(a,button,input,select,textarea,summary,[tabindex],[contenteditable]):focus-visible{
+ outline:3px solid #2256ca!important;outline-offset:2px!important;box-shadow:0 0 0 3px #fff,0 0 0 6px #fff!important
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::after,*::before{scroll-behavior:auto!important;transition-duration:0s!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+dialog[data-lx-find][open]{display:block!important;position:fixed!important;inset:0!important;margin:auto!important;width:min(440px,90vw)!important;height:fit-content!important;max-height:88vh!important;box-sizing:border-box!important;padding:22px!important;border:1px solid #aac4ee!important;border-radius:18px!important;background:#fff!important;color:#142849!important;box-shadow:0 18px 68px #09163240!important;text-align:left!important;font:16px/1.5 system-ui,sans-serif!important;overflow:auto!important}
+dialog[data-lx-find]::backdrop{background:#07172b80!important}
+dialog[data-lx-find] strong{font-size:19px;color:#142849!important}
+dialog[data-lx-find] :is(input,button,small,div){position:static!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;letter-spacing:normal!important;text-transform:none!important;font:15px/1.4 system-ui,sans-serif!important;text-align:left!important;color:#142849!important}
+dialog[data-lx-find] input,dialog[data-lx-find] button{height:auto!important;background:#f1f6fd!important;margin:0!important;padding:8px 12px!important;min-height:36px!important;border-radius:8px!important;border:1px solid transparent!important;white-space:normal!important;overflow-wrap:anywhere!important;cursor:pointer!important}
+dialog[data-lx-find]>button{float:right!important;width:auto!important}
+dialog[data-lx-find] input{display:block!important;width:100%!important;margin:18px 0 10px!important;border-color:#6982ad!important;background:#fff!important;cursor:text!important}
+dialog[data-lx-find] input::placeholder{color:#4a6386!important}
+dialog[data-lx-find] div{display:block!important;max-height:38vh!important;margin:6px -6px!important;padding:6px!important;overflow:auto!important}
+dialog[data-lx-find] button[data-target]{display:block!important;width:100%!important;margin-bottom:6px!important}
+dialog[data-lx-find] button:is(:hover,:focus-visible){background:#173f8a!important;color:#fff!important}
+dialog[data-lx-find] small{display:block!important;font-size:13px!important;color:#455b7c!important}
+@media(forced-colors:active){:focus-visible{outline-color:Highlight!important}}
+</style><script>(function installControlFinder(){
+  const keys = 'button,a[href],input:not([type=hidden]),select,textarea,summary,[contenteditable=true],[tabindex],[role=button]';
+  let dlg;
+  function open(){
+    if(dlg || document.querySelector('dialog[open],[aria-modal="true"]:not([hidden])'))return;
+    const zh = document.documentElement.lang.toLowerCase().startsWith('zh');
+    const previous = document.activeElement;
+    const items=[];
+    for(const el of document.querySelectorAll(keys)){
+      if(el.tabIndex<0 || el.matches(':disabled,[aria-disabled=true]') || el.closest('[hidden],[inert],[aria-hidden=true]') || !el.getClientRects().length || getComputedStyle(el).visibility!=='visible')continue;
+      const label = el.getAttribute('aria-label') || el.labels?.[0]?.textContent || el.title ||
+        el.getAttribute('placeholder') || (el.matches('button,a,summary,[role=button]') ? el.textContent : '') || el.name || el.id;
+      if(!label)continue;
+      const text=label.trim().replace(/\s+/g,' ').slice(0,112);
+      if(text)items.push({el,text});
+    }
+    dlg=document.createElement('dialog');
+    dlg.setAttribute('data-lx-find','');
+    const heading=zh?'查找操作':'Find a control';
+    dlg.setAttribute('aria-label',heading);
+    function child(type,text,parent=dlg){
+      const e=document.createElement(type);
+      if(text)e.textContent=text;
+      parent.append(e);return e;
+    }
+    child('strong',heading);
+    const close=child('button',zh?'关闭':'Close');
+    close.type='button';
+    close.addEventListener('click',dismiss);
+    const input=child('input');
+    input.setAttribute('aria-label',heading);
+    input.autocomplete='off'; input.spellcheck=false;
+    input.placeholder=zh?'输入按钮或输入框名称':'Search buttons and fields';
+    const info=child('small');
+    info.setAttribute('role','status');
+    const list=child('div');
+    const hint=child('small',zh?'回车只移动焦点，Esc 返回。':'Enter moves focus only. Esc returns.');
+    const box=dlg;
+    for(const type of ['click','input','change','keyup'])box.addEventListener(type,e=>e.stopPropagation());
+    function dismiss(){
+      if(!box.open)return;
+      box.close();box.remove();dlg=null;
+      if(previous?.isConnected)previous.focus({preventScroll:true});
+    }
+    function go(el){
+      if(!el?.isConnected)return;
+      dismiss();
+      el.focus({preventScroll:true});
+      el.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
+    }
+    function render(){
+      list.replaceChildren();
+      const terms=input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const matches=items.filter(row=>terms.every(t=>row.text.toLowerCase().includes(t)));
+      info.textContent=matches.length?(zh?matches.length+' 个匹配项':matches.length+' matches'):(zh?'没有匹配项，试试更短的词。':'No match. Try a shorter term.');
+      for(const row of matches){
+        const b=child('button',row.text,list);
+        b.type='button';b.setAttribute('data-target','');
+        b.addEventListener('click',()=>go(row.el));
+      }
+    }
+    input.addEventListener('input',render);
+    box.addEventListener('keydown',event=>{
+      if(event.isComposing)return;
+      event.stopPropagation();
+      if(event.key==='Escape'){event.preventDefault();dismiss();return;}
+      if(event.key==='Enter'&&event.target===input){event.preventDefault();list.firstElementChild?.click();return;}
+      if(event.key==='ArrowDown'||event.key==='ArrowUp'){
+        event.preventDefault();
+        const down=event.key==='ArrowDown';
+        const next=event.target===input?(down?list.firstElementChild:list.lastElementChild):(down?event.target.nextElementSibling:event.target.previousElementSibling);
+        (next?.matches('button[data-target]')?next:input).focus();
+      }
+    },true);
+    box.addEventListener('cancel',event=>{event.preventDefault();dismiss();});
+    box.addEventListener('close',()=>{if(dlg===box){box.remove();dlg=null;}},{once:true});
+    document.body.append(box);render();box.showModal();input.focus();
+  }
+  window.addEventListener('keydown',e=>{
+    if(e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.repeat && !e.isComposing && (e.code==='Slash'||e.key==='/')){
+      e.preventDefault();e.stopImmediatePropagation();open();
+    }
+  },true);
+})();</script>
 </body>
 </html>

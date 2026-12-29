@@ -1,6 +1,9 @@
 # LXMarkSpool
 
-**0.1.0** · Make a numbered guide from screenshots you already have. Edit offline in a desktop browser. The three sample pages illustrate how to mark a route, move a step and export a guide.
+**0.1.1**  In the offline page, press **Alt + /** to find a button or field. Enter moves focus without activating it. Esc returns to your work. Keyboard focus is easier to see and the page respects reduced motion.
+
+
+**0.1.1** · Make a numbered guide from screenshots you already have. Edit offline in a desktop browser. The three sample pages illustrate how to mark a route, move a step and export a guide.
 
 [**Download LXMarkSpool.html**](https://github.com/xytlx/LXMarkSpool/releases/latest/download/LXMarkSpool.html) · [All downloads](https://github.com/xytlx/LXMarkSpool/releases/latest) · [Chinese guide](README.zh-CN.md)
 

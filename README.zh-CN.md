@@ -1,5 +1,8 @@
 # LXMarkSpool · 旧截图分步标注器
 
+**0.1.1**  在离线网页按 **Alt + /**，输入按钮或输入框名称，按回车即可定位。不会自动执行操作。按 Esc 返回。 支持系统的减少动画设置。
+
+
 [下载独立程序](https://github.com/xytlx/LXMarkSpool/releases/latest/download/LXMarkSpool.html) · [English](README.md)
 
 1. 保存 **LXMarkSpool.html**，双击用桌面版 Chrome 或 Edge 打开。无需安装、联网或启动服务器。首次为英文，点击右上角「简体中文」即时切换。只有明确选择的语言会在本机保存。偏好无效时回退英文，存储受限时仅本次有效。
